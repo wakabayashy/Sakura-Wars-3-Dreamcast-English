@@ -2,11 +2,11 @@
 
 An independent AI-assisted English fan translation of **Sakura Wars 3: Is Paris Burning? (Sakura Taisen 3: Paris wa Moete Iru ka)** for the **Sega Dreamcast**.
 
-> **Current status: Early development — translation just started.**
+> **Current status: Private Beta Testing — December 11, 2026.**
 
 ## About the Project
 
-The goal is to make the original Japanese Dreamcast game accessible to English-speaking players through a complete English fan translation. Translation and technical development have only just begun.
+The goal is to make the original Japanese Dreamcast game accessible to English-speaking players through a complete English fan translation. The project has now reached Private Beta Testing. The current build is ready for feedback from approved testers.
 
 ## Project Information
 
@@ -17,9 +17,9 @@ The goal is to make the original Japanese Dreamcast game accessible to English-s
 | Game discs | 3 |
 | Original language | Japanese |
 | Target language | English |
-| Translation | Just started |
-| Technical development | Early development |
-| Beta testing | Not started |
+| Translation | Private Beta build ready |
+| Technical development | Beta fixes and testing |
+| Beta testing | Private — access on request via Discord |
 | Public patch | Not available |
 | Release date | Not announced |
 
@@ -27,17 +27,21 @@ The goal is to make the original Japanese Dreamcast game accessible to English-s
 
 The project aims to cover story dialogue and character events across all three discs, LIPS choices, menus, graphical and battle interfaces, tutorials, system messages, save/load screens, mini-games, endings and cutscene subtitles where technically possible.
 
-AI assistance is combined with technical development, editing, contextual corrections, terminology harmonization and in-game verification. The goal is to preserve the original visual presentation and provide a coherent English experience. These are development objectives, not claims of completed work.
+AI assistance is combined with technical development, editing, contextual corrections, terminology harmonization and in-game verification. The goal is to preserve the original visual presentation and provide a coherent English experience. The current Beta phase will help identify any remaining issues in these areas across the three discs.
 
 ## Testing and Releases
 
-There is no public patch or Beta currently available. Testing and release information will be announced when the project is sufficiently advanced. No completion percentage or estimated release date has been announced.
+Private Beta Testing is now open. Contact me through Discord to request access. The patch is distributed privately to approved testers; there is no public patch or release date yet.
+
+Please report untranslated text, translation and contextual errors, LIPS issues, text overflow, graphical problems, subtitle timing, crashes, disc-transition issues and progression blockers. Screenshots, the relevant episode or scene, disc number, steps to reproduce the issue and hardware or emulator details are especially helpful.
+
+I will investigate reported issues and make the necessary corrections before the public release.
 
 ## Sakura Wars Dreamcast Projects
 
 - [Sakura Wars 1](https://github.com/wakabayashy/Sakura-Wars-1-Dreamcast-English-Translation) — Translation complete; Beta testing in progress.
-- [Sakura Wars 2](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English) — Translation and editing in progress.
-- **Sakura Wars 3** — Translation just started.
+- [Sakura Wars 2](https://github.com/wakabayashy/Sakura-Wars-2-Dreamcast-English) — Private Beta Testing.
+- **Sakura Wars 3** — Private Beta Testing.
 - [Sakura Wars 4](https://github.com/wakabayashy/Sakura-Wars-4-Dreamcast-English) — Beta testing in progress.
 
 ## Community
@@ -45,6 +49,8 @@ There is no public patch or Beta currently available. Testing and release inform
 **Discord:** https://discord.gg/qf33SZmpn
 
 **GitHub profile and all project statuses:** https://github.com/wakabayashy
+
+**RetroGameTalk project thread:** https://retrogametalk.com/threads/sakura-wars-3-is-paris-burning-dreamcast-english-translation-project.75695/
 
 ## Project Credits
 
