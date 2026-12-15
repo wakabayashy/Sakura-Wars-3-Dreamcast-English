@@ -46,7 +46,7 @@ I will investigate reported issues and make the necessary corrections before the
 
 ## Community
 
-**Discord:** https://discord.gg/qf33SZmpn
+**Discord:** https://discord.gg/BF7cZzXt3U
 
 **GitHub profile and all project statuses:** https://github.com/wakabayashy
 
